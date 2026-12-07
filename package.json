@@ -1,0 +1,14 @@
+{
+  "name": "c2c-field-desk-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node start.mjs",
+    "demo": "node start.mjs --practice",
+    "explain": "node demo/explain.mjs"
+  }
+}
